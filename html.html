@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnowGrid</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <main class="wrap">
+        <header class="bar">
+            <div>
+                <h1>SnowGrid</h1>
+                <p class="sub">12 holiday picross puzzles</p>
+            </div>
+            <div class="hud">
+                <span>Solved <b id="solved">0/12</b></span>
+                <span>Mistakes <b id="mistakes">0/3</b> </span>
+                <span>Time<b id="clock">00:00</b></span>
+            </div>
+        </header>
+        <div id="levels" class="levels"></div>
+        <section class="panel">
+            <div class="panel-top">
+                <h2 id="title">Level 1</h2>
+                <div class="btns">
+                    <button id="fillBtn" class="on" type="button">Fill</button>  
+                    <button id="markBtn" type="button">X</button>
+                    <button id="resetBtn" type="button">Reset</button>
+                </div>
+           </div>
+           <div id="grid" class="grid" role="grid"></div>
+           <div id="result" class="result hide">
+            <p id="resultText"></p>
+            <div class="btns">
+                <button id="copyBtn" class="share" type="button">Copy result</button>
+                <button id="nextBtn" type="button"> NEXT </button>
+            </div>
+           </div>
+        </section>
+        <p class="note">Left drag fills, right click or X marks.<span id="msg"></span></p>
+    </main>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
